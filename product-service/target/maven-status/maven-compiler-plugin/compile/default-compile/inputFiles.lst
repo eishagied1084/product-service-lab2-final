@@ -1,0 +1,10 @@
+C:\product-service\src\main\java\com\ctbe\productservice\controller\HealthController.java
+C:\product-service\src\main\java\com\ctbe\productservice\controller\ProductController.java
+C:\product-service\src\main\java\com\ctbe\productservice\dto\ProductRequest.java
+C:\product-service\src\main\java\com\ctbe\productservice\dto\ProductResponse.java
+C:\product-service\src\main\java\com\ctbe\productservice\exception\GlobalExceptionHandler.java
+C:\product-service\src\main\java\com\ctbe\productservice\exception\ResourceNotFoundException.java
+C:\product-service\src\main\java\com\ctbe\productservice\model\Product.java
+C:\product-service\src\main\java\com\ctbe\productservice\ProductServiceApplication.java
+C:\product-service\src\main\java\com\ctbe\productservice\repository\ProductRepository.java
+C:\product-service\src\main\java\com\ctbe\productservice\service\ProductService.java
